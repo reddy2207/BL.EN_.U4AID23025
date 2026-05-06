@@ -1,0 +1,11 @@
+{
+  "name": "jayanth_frontend_workspace",
+  "private": true,
+  "scripts": {
+    "test": "npm --prefix notification_app_be test",
+    "start": "npm --prefix notification_app_be start",
+    "start:be": "npm --prefix notification_app_be start",
+    "start:fe": "npm --prefix notification_app_fe start",
+    "test:fe": "npm --prefix notification_app_fe test"
+  }
+}
